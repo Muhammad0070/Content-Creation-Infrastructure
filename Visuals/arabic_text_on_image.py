@@ -8,7 +8,7 @@
 سطر تاني" --font "Amiri-Bold.ttf" --size 90 --color white --position bottom
 
 لو محددتش خط، بيستخدم الخط الافتراضي في النظام، وهو غالبًا مش هيدعم العربي كويس.
-نزّل خط عربي زي Amiri من https://github.com/aliftype/amiri/releases وحط مساره في --font.
+نزّل خط عربي زي Amiri من https://fonts.google.com/specimen/Amiri وحط مساره في --font.
 """
 
 import argparse
