@@ -45,7 +45,7 @@ python Visuals/arabic_text_on_image.py "صورة.png" \
   --font "Amiri-Bold.ttf" --size 90 --color white --position bottom --out "نهائي.png"
 ```
 
-نزّل خط Amiri من [مستودع Amiri](https://github.com/aliftype/amiri/releases) وحط مساره في `--font`.
+نزّل خط Amiri من [صفحة Amiri على Google Fonts](https://fonts.google.com/specimen/Amiri) (زر Download family) وحط مسار ملف الـ ttf في `--font`. ينفع أي خط عربي تاني عندك.
 
 **ليه محتاجين `arabic-reshaper` و`python-bidi`؟** لأن Pillow بيرسم الحروف منفصلة وبترتيب غلط. الأداتين دول بيظبطوا شكل الحروف المتصلة واتجاه السطر من اليمين للشمال قبل الرسم.
 
