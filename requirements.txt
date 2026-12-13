@@ -1,0 +1,12 @@
+# أدوات بايثون المجانية اللي المستودع ده بيستخدمها.
+# التثبيت: pip install -r requirements.txt
+# ملاحظة: محتاج Python 3.12 أو أحدث.
+#
+# FFmpeg مش هنا لأنه مش مكتبة بايثون، لازم تنزّله لوحده. راجع README.md
+
+faster-whisper>=1.2,<2
+moviepy>=2.2,<3
+pillow>=11
+arabic-reshaper>=3.1
+python-bidi>=0.6
+rembg>=2.0.90
